@@ -282,7 +282,9 @@
 
   /* Footer */
   footer { padding: 40px 0 56px; border-top: 1px solid var(--border); font-size: 14px; color: var(--text-3); }
-  .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 32px; }
+  .foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; }
+  .made-by { flex-basis: 100%; }
+  .made-by a, .made-by img { display: block; width: 205px; height: 52px; }
   .foot nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
   .foot a { color: var(--text-2); text-decoration: none; }
   .foot a:hover { color: var(--text); text-decoration: underline; }
@@ -480,10 +482,13 @@
 
 <footer>
   <div class="wrap foot">
+    <div class="made-by"><a href="https://itsbryfrost.github.io/"><img src="rubber-duck-studio.svg" width="205" height="52" alt="Made by Rubber Duck Studio"></a></div>
     <span data-i18n="footer.tagline">Loadout, for Windows</span>
     <nav aria-label="Links">
       <a href="https://github.com/ItsBryFrost/loadout-releases/issues/new" data-i18n="footer.report">Report a problem</a>
       <a href="https://github.com/ItsBryFrost/loadout-releases/releases" data-i18n="footer.versions">All versions</a>
+      <a href="https://discord.gg/ySFtmwKxXp">Discord</a>
+      <a href="https://github.com/ItsBryFrost">GitHub</a>
     </nav>
   </div>
 </footer>
