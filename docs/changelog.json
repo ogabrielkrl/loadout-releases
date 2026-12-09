@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.8.4",
+    "date": "2026-12-09",
+    "changes": [
+      {
+        "title": {
+          "en": "New home on GitHub",
+          "pt": "Novo endereço no GitHub",
+          "es": "Nueva dirección en GitHub"
+        },
+        "text": {
+          "en": "Loadout's downloads now live at github.com/ogabrielkrl/loadout-releases, and its website at ogabrielkrl.github.io/loadout-releases. Updates and the Report a problem button use the new address from now on.",
+          "pt": "Os downloads do Loadout agora ficam em github.com/ogabrielkrl/loadout-releases, e o site em ogabrielkrl.github.io/loadout-releases. As atualizações e o botão de relatar um problema usam o novo endereço daqui em diante.",
+          "es": "Las descargas de Loadout ahora están en github.com/ogabrielkrl/loadout-releases, y su web en ogabrielkrl.github.io/loadout-releases. Las actualizaciones y el botón de reportar un problema usan la nueva dirección a partir de ahora."
+        }
+      }
+    ]
+  },
+  {
     "version": "0.8.3",
     "date": "2026-11-26",
     "changes": [
