@@ -4,7 +4,7 @@ Open your apps, and whole setups of them, in one click. Pin the apps you use, in
 
 ## Download
 
-Get **`Loadout_x.y.z_x64-setup.exe`** from the [latest release](https://github.com/ItsBryFrost/loadout-releases/releases/latest) and run it. No admin rights needed; Loadout installs for your user only. Windows 10 and 11.
+Get **`Loadout_x.y.z_x64-setup.exe`** from the [latest release](https://github.com/ogabrielkrl/loadout-releases/releases/latest) and run it. No admin rights needed; Loadout installs for your user only. Windows 10 and 11.
 
 Windows may say **"Windows protected your PC"** because Loadout isn't code-signed yet. Click **More info → Run anyway**.
 
