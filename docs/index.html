@@ -343,7 +343,7 @@
       <h1 data-i18n-html="hero.title">Your whole setup,<br> one click.</h1>
       <p class="lede" data-i18n="hero.lede">Loadout opens Discord, OBS, your game and everything else you need, in the order you choose. It waits where you tell it to and skips anything that's already open.</p>
       <div class="cta">
-        <a class="btn js-download" href="https://github.com/ItsBryFrost/loadout-releases/releases/latest">
+        <a class="btn js-download" href="https://github.com/ogabrielkrl/loadout-releases/releases/latest">
           <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span data-i18n="cta.download">Download for Windows</span>
         </a>
@@ -419,7 +419,7 @@
       <div>
         <h2 data-i18n="install.h">Install</h2>
         <p class="intro" data-i18n="install.intro">About a minute, start to finish. No admin rights needed.</p>
-        <a class="btn js-download" href="https://github.com/ItsBryFrost/loadout-releases/releases/latest">
+        <a class="btn js-download" href="https://github.com/ogabrielkrl/loadout-releases/releases/latest">
           <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <span data-i18n="cta.download">Download for Windows</span>
         </a>
@@ -482,13 +482,13 @@
 
 <footer>
   <div class="wrap foot">
-    <div class="made-by"><a href="https://itsbryfrost.github.io/"><img src="rubber-duck-studio.svg" width="205" height="52" alt="Made by Rubber Duck Studio"></a></div>
+    <div class="made-by"><a href="https://ogabrielkrl.github.io/"><img src="rubber-duck-studio.svg" width="205" height="52" alt="Made by Rubber Duck Studio"></a></div>
     <span data-i18n="footer.tagline">Loadout, for Windows</span>
     <nav aria-label="Links">
-      <a href="https://github.com/ItsBryFrost/loadout-releases/issues/new" data-i18n="footer.report">Report a problem</a>
-      <a href="https://github.com/ItsBryFrost/loadout-releases/releases" data-i18n="footer.versions">All versions</a>
+      <a href="https://github.com/ogabrielkrl/loadout-releases/issues/new" data-i18n="footer.report">Report a problem</a>
+      <a href="https://github.com/ogabrielkrl/loadout-releases/releases" data-i18n="footer.versions">All versions</a>
       <a href="https://discord.gg/ySFtmwKxXp">Discord</a>
-      <a href="https://github.com/ItsBryFrost">GitHub</a>
+      <a href="https://github.com/ogabrielkrl">GitHub</a>
     </nav>
   </div>
 </footer>
@@ -800,7 +800,7 @@
   applyLanguage();
 
   // ---------- Point the download buttons straight at the latest installer ----------
-  fetch("https://api.github.com/repos/ItsBryFrost/loadout-releases/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
+  fetch("https://api.github.com/repos/ogabrielkrl/loadout-releases/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
     .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
     .then(function (rel) {
       var exe = (rel.assets || []).find(function (a) { return /-setup\.exe$/i.test(a.name); });
